@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная №7 — Лента постов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Лента постов</h1>
+    <input 
+      type="text" 
+      id="search-input" 
+      class="search-input" 
+      placeholder="Поиск по заголовку..."
+    >
+  </header>
+
+  <main class="container">
+    <!-- Контейнер для карточек постов -->
+    <section id="posts-container" class="posts-list"></section>
+
+    <!-- Блок для сообщений об ошибках -->
+    <div id="error-message" class="status-message error hidden"></div>
+
+    <!-- Индикатор загрузки -->
+    <div id="loader" class="loader hidden">Загрузка...</div>
+
+    <!-- Сообщение об окончании постов -->
+    <div id="end-message" class="status-message hidden">Больше постов нет</div>
+  </main>
+
+  <script type="module" src="controller.js"></script>
+</body>
+</html>

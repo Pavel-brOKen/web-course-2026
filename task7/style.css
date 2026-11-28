@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.5;
+}
+
+.header {
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 600px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.post-title {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #1a202c;
+  text-transform: capitalize;
+}
+
+.post-body {
+  color: #4a5568;
+  margin-bottom: 12px;
+}
+
+.post-author {
+  font-size: 13px;
+  color: #718096;
+  font-weight: 600;
+}
+
+.status-message,
+.loader {
+  text-align: center;
+  padding: 20px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.error {
+  color: #e53e3e;
+  background: #fff5f5;
+  border: 1px solid #feb2b2;
+  border-radius: 6px;
+  margin-top: 16px;
+}
+
+.hidden {
+  display: none;
+}
