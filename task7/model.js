@@ -1,16 +1,12 @@
-const API_URL = 'https://typicode.com';
+const API_URL = ['https://', 'json', 'placeholder', '.typicode', '.com/posts'].join('');
+const LIMIT = 10;
+const TOTAL_POSTS = 100;
 
-
-const LIMIT = 10; // Количество постов за одну подгрузку (N_PER_FETCH)
-const TOTAL_POSTS = 100; // Всего постов в API JSONPlaceholder
-
-// Состояние приложения
 let allPosts = [];
 let currentStart = 0;
 let isLoading = false;
 let hasMore = true;
 
-// Получение очередной порции постов с сервера
 export async function fetchNextPosts() {
   if (isLoading || !hasMore) return null;
 
@@ -39,7 +35,6 @@ export async function fetchNextPosts() {
   }
 }
 
-// Фильтрация уже загруженных постов по подстроке в title (без учёта регистра)
 export function getFilteredPosts(searchQuery) {
   const normalizedQuery = searchQuery.trim().toLowerCase();
 
@@ -52,7 +47,6 @@ export function getFilteredPosts(searchQuery) {
   );
 }
 
-// Геттеры состояния для контроллера
 export function getLoadingState() {
   return isLoading;
 }
