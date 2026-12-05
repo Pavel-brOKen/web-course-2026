@@ -1,5 +1,5 @@
-const url = new URL('/posts', 'https://json' + 'https://typicode.com');
-const API_URL = url.href;
+const API_URL = 'https://typicode.com';
+
 
 const LIMIT = 10; // Количество постов за одну подгрузку (N_PER_FETCH)
 const TOTAL_POSTS = 100; // Всего постов в API JSONPlaceholder
