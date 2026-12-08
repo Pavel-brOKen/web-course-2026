@@ -1,17 +1,14 @@
-// controller.js — состояние игры и связка logic ↔ view.
-
 import * as logic from './logic.js';
 import * as view  from './view.js';
 
-// Состояние живёт только здесь.
+
 const state = {
   secretNumber: '',
   attempts: 0,
-  history: [],   // [{ guess, bulls, cows }, ...]
+  history: [],   
   isGameOver: false,
 };
 
-/** Новая игра: сброс состояния и представления. */
 export function startNewGame() {
   state.secretNumber = logic.generateSecretNumber();
   state.attempts = 0;
@@ -22,7 +19,7 @@ export function startNewGame() {
   view.focusInput();
 }
 
-/** Обработка одной попытки игрока. */
+
 export function handleCheck() {
   if (state.isGameOver) return;
 
