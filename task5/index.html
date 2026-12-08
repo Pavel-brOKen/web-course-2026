@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СИМОН · Sequence Memory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-state="idle">
+
+  <!-- Декоративные диагонали (конструктивизм) -->
+  <div class="corner-stripe tl" aria-hidden="true"></div>
+  <div class="corner-stripe br" aria-hidden="true"></div>
+
+  <!-- Вертикальная метка сбоку -->
+  <div class="side-label" aria-hidden="true">SIMON · SEQUENCE · 2026</div>
+
+  <!-- Зерно для текстуры -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="app">
+
+    <header class="title">
+      <h1>СИМОН</h1>
+      <span class="title-sub">Говорит · Sequence Memory</span>
+    </header>
+
+    <section class="level" aria-label="Уровень">
+      <span class="level-prefix">УР.</span>
+      <span class="level-num" id="level">00</span>
+    </section>
+
+    <div class="board-frame">
+      <span class="fc tl" aria-hidden="true"></span>
+      <span class="fc tr" aria-hidden="true"></span>
+      <span class="fc bl" aria-hidden="true"></span>
+      <span class="fc br" aria-hidden="true"></span>
+      <div class="board">
+        <button class="sector" data-index="0" aria-label="Сектор 1"></button>
+        <button class="sector" data-index="1" aria-label="Сектор 2"></button>
+        <button class="sector" data-index="2" aria-label="Сектор 3"></button>
+        <button class="sector" data-index="3" aria-label="Сектор 4"></button>
+      </div>
+    </div>
+
+    <button id="startBtn" class="btn-start">Старт</button>
+    <p class="message" id="message"></p>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
