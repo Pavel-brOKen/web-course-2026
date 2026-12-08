@@ -1,6 +1,6 @@
-const form = document.querySelector('#todo-form');
-const input = document.querySelector('#todo-input');
-const list = document.querySelector('#todo-list');
+const formEl = document.querySelector('#todo-form');
+const inputEl = document.querySelector('#todo-input');
+const listEl = document.querySelector('#todo-list');
 const remainingCount = document.querySelector('#remaining-count');
 const completedCount = document.querySelector('#completed-count');
 const errorMessage = document.querySelector('#error-message');
@@ -95,23 +95,23 @@ function updateFilterButtons() {
   });
 }
 
-function render() {
+function render(to=document.querySelector('#todo-list')) {
   const visibleTodos = getVisibleTodos();
 
-  list.innerHTML = '';
+  listEl.innerHTML = '';
   visibleTodos
     .map(createTodoElement)
-    .forEach((element) => list.appendChild(element));
+    .forEach((element) => listEl.appendChild(element));
 
   updateStats();
   updateFilterButtons();
 }
 
-form.addEventListener('submit', (event) => {
+formEl.addEventListener('submit', (event) => {
   event.preventDefault();
-  addTodo(input.value);
-  input.value = '';
-  input.focus();
+  addTodo(inputEl.value);
+  inputEl.value = '';
+  inputEl.focus();
 });
 
 filterButtons.forEach((button) => {
